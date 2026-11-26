@@ -39,7 +39,7 @@ const Statistics = () => {
             </tr>
             <tr>
               <td>positive</td>
-              <td>{positive}%</td>
+              <td>{positive} %</td>
             </tr>
           </tbody>
         </table>

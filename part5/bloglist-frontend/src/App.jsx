@@ -160,8 +160,8 @@ const App = () => {
   // =========================
 
   useEffect(() => {
-    blogService.getAll().then((blogs) => {
-      setBlogs(blogs);
+    blogService.getAll().then((initialBlogs) => {
+      setBlogs(initialBlogs);
     });
   }, []);
 
