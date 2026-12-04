@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  background: #2f2f2f;
+  color: #1f1f1f;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  padding: 0;
+}
+
+.app-shell {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 20px 40px;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1f82d9;
+  color: #fff;
+  padding: 18px 22px;
+  border-radius: 0;
+  box-sizing: border-box;
+}
+
+.app-title {
+  margin: 0;
+  font-size: clamp(2rem, 2.6vw, 2.8rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.main-nav a,
+.main-nav button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.main-nav button {
+  padding: 0;
+}
+
+.user-chip {
+  color: #dfeeff;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.success,
+.error {
+  margin: 20px 0 0;
+  padding: 14px 18px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.success {
+  color: #0f5a13;
+  background: #dff4df;
+  border-color: #9ad29d;
+}
+
+.error {
+  color: #a12626;
+  background: #f7dada;
+  border-color: #e0a7a7;
+}
+
+form {
+  max-width: 780px;
+  margin: 20px 0 0;
+  padding: 22px 28px 18px;
+  background: #f3f3f3;
+  border: 1px solid #dadada;
+  box-sizing: border-box;
+}
+
+form h2 {
+  margin: 0 0 18px;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+form div {
+  margin-bottom: 14px;
+}
+
+form input {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid #b9b9b9;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+form button,
+button {
+  background: #1f82d9;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+form button {
+  min-width: 140px;
+}
+
+button:hover,
+.main-nav button:hover {
+  opacity: 0.92;
+}
+
+.blog-item {
+  background: #f8f8f8;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  margin: 8px 0;
+  padding: 12px 14px;
+}
+
+.blog-item a {
+  color: #1d1d1d;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .main-nav {
+    gap: 10px 16px;
+  }
+}
